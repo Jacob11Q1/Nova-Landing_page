@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A modern landing page built with HTML, CSS, and JS." />
+    <title>NovaLaunch — Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Skip link -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Top progress bar -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a class="brand" href="#home" aria-label="NovaLaunch home">
+                <span class="brand__mark" aria-hidden="true">◆</span>
+                <span class="brand__text">NovaLaunch</span>
+            </a>
+
+            <nav class="nav" aria-label="Primary navigation">
+                <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+                    <span class="sr-only">Toggle menu</span>
+                    <span class="burger" aria-hidden="true"></span>
+                </button>
+
+                <ul class="nav__menu" id="navMenu">
+                    <li><a class="nav__link" href="#features">Features</a></li>
+                    <li><a class="nav__link" href="#how">How it works</a></li>
+                    <li><a class="nav__link" href="#testimonials">Testimonials</a></li>
+                    <li><a class="nav__link" href="#pricing">Pricing</a></li>
+                    <li><a class="nav__link" href="#faq">FAQ</a></li>
+                    <li class="nav__cta">
+                        <a class="btn btn--primary" href="#contact">Get started</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="container hero__grid">
+                <div class="hero__content">
+                    <p class="pill">
+                        <span class="pill__dot" aria-hidden="true"></span>
+                        Launch faster. Look premium. Stay simple.
+                    </p>
+
+                    <h1 class="hero__title">
+                        A landing page that feels like a <span class="grad">real product</span>.
+                    </h1>
+
+                    <p class="hero__subtitle">
+                        NovaLaunch is a modern template built with pure HTML, CSS, and JavaScript.
+                        Clean UI, smooth interactions, and no framework headaches.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#pricing">See pricing</a>
+                        <a class="btn btn--ghost" href="#features">Explore features</a>
+                    </div>
+
+                    <div class="hero__meta">
+                        <div class="meta">
+                            <span class="meta__big" id="liveUsers">2,418</span>
+                            <span class="meta__small">active users</span>
+                        </div>
+                        <div class="meta">
+                            <span class="meta__big">4.9/5</span>
+                            <span class="meta__small">avg rating</span>
+                        </div>
+                        <div class="meta">
+                            <span class="meta__big">24/7</span>
+                            <span class="meta__small">support vibes</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__card" aria-label="Product preview">
+                    <div class="preview">
+                        <div class="preview__top">
+                            <div class="dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="preview__label">Dashboard Preview</span>
+                            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                                <span class="icon-sun" aria-hidden="true">☀</span>
+                                <span class="icon-moon" aria-hidden="true">🌙</span>
+                            </button>
+                        </div>
+
+                        <div class="preview__body">
+                            <div class="stat-grid">
+                                <div class="stat">
+                                    <p class="stat__label">Conversion</p>
+                                    <p class="stat__value">+18.2%</p>
+                                    <p class="stat__hint">week over week</p>
+                                </div>
+                                <div class="stat">
+                                    <p class="stat__label">Bounce rate</p>
+                                    <p class="stat__value">23%</p>
+                                    <p class="stat__hint">down from 31%</p>
+                                </div>
+                                <div class="stat">
+                                    <p class="stat__label">Page speed</p>
+                                    <p class="stat__value">98</p>
+                                    <p class="stat__hint">lighthouse score</p>
+                                </div>
+                                <div class="stat">
+                                    <p class="stat__label">Uptime</p>
+                                    <p class="stat__value">99.9%</p>
+                                    <p class="stat__hint">steady & calm</p>
+                                </div>
+                            </div>
+
+                            <div class="mini-chart" aria-hidden="true">
+                                <div class="bar" style="--h: 45%"></div>
+                                <div class="bar" style="--h: 60%"></div>
+                                <div class="bar" style="--h: 52%"></div>
+                                <div class="bar" style="--h: 78%"></div>
+                                <div class="bar" style="--h: 66%"></div>
+                                <div class="bar" style="--h: 88%"></div>
+                            </div>
+
+                            <div class="note">
+                                <p><strong>Pro tip:</strong> This whole page is framework-free. You can host it on
+                                    GitHub Pages in 2 minutes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container logos" aria-label="Trusted by">
+                <p class="logos__label">Trusted by teams that like clean code</p>
+                <div class="logos__row">
+                    <span class="logo-chip">Atlas</span>
+                    <span class="logo-chip">Kairo</span>
+                    <span class="logo-chip">Northwind</span>
+                    <span class="logo-chip">Brew&Co</span>
+                    <span class="logo-chip">WareQ</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">Everything you need to look legit</h2>
+                    <p class="section__subtitle">Fast UI, sensible layout, and small JS touches that feel expensive.</p>
+                </div>
+
+                <div class="grid cards">
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">⚡</div>
+                        <h3 class="card__title">Blazing performance</h3>
+                        <p class="card__text">No heavy frameworks. Just clean code and smart CSS, so it loads fast.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">🧠</div>
+                        <h3 class="card__title">Accessible by default</h3>
+                        <p class="card__text">Skip link, focus states, reduced motion support, and sensible markup.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">📱</div>
+                        <h3 class="card__title">Responsive layout</h3>
+                        <p class="card__text">Looks good on phones, tablets, and wide screens without drama.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">🎛️</div>
+                        <h3 class="card__title">Micro-interactions</h3>
+                        <p class="card__text">Accordion FAQ, pricing toggle, active nav state, and smooth scroll.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">🌗</div>
+                        <h3 class="card__title">Theme toggle</h3>
+                        <p class="card__text">Light/dark theme with localStorage persistence. You love to see it.</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <div class="card__icon" aria-hidden="true">🧰</div>
+                        <h3 class="card__title">Easy to customize</h3>
+                        <p class="card__text">Update colors, copy, and sections in minutes. Keep it simple, ship it.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="section section--alt" id="how">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">How it works</h2>
+                    <p class="section__subtitle">A sane process. Like the old-school web days, but with modern polish.
+                    </p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step reveal">
+                        <div class="step__num">1</div>
+                        <div>
+                            <h3 class="step__title">Clone and edit</h3>
+                            <p class="step__text">Replace brand, text, pricing, and links. You’re already 80% done.</p>
+                        </div>
+                    </li>
+                    <li class="step reveal">
+                        <div class="step__num">2</div>
+                        <div>
+                            <h3 class="step__title">Add your content</h3>
+                            <p class="step__text">Drop in screenshots, real testimonials, and your offer details.</p>
+                        </div>
+                    </li>
+                    <li class="step reveal">
+                        <div class="step__num">3</div>
+                        <div>
+                            <h3 class="step__title">Deploy in minutes</h3>
+                            <p class="step__text">Host on GitHub Pages, Netlify, or any static host. Simple win.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section" id="testimonials">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">People say nice things (wild)</h2>
+                    <p class="section__subtitle">Social proof is cringe until it pays your rent.</p>
+                </div>
+
+                <div class="grid testimonials">
+                    <figure class="quote reveal">
+                        <blockquote>
+                            “This feels like a SaaS landing page from a real startup, not a homework assignment.”
+                        </blockquote>
+                        <figcaption>— Lina, Product Designer</figcaption>
+                    </figure>
+
+                    <figure class="quote reveal">
+                        <blockquote>
+                            “The JS is clean and readable. I didn’t feel like I was wrestling spaghetti.”
+                        </blockquote>
+                        <figcaption>— Omar, Frontend Dev</figcaption>
+                    </figure>
+
+                    <figure class="quote reveal">
+                        <blockquote>
+                            “Theme toggle + accordion + pricing toggle? This is portfolio gold.”
+                        </blockquote>
+                        <figcaption>— Sara, Hiring Manager</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="section section--alt" id="pricing">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">Pricing that doesn’t insult people</h2>
+                    <p class="section__subtitle">Monthly vs yearly toggle included, because we’re not animals.</p>
+
+                    <div class="toggle" role="group" aria-label="Billing cycle toggle">
+                        <span class="toggle__label" id="billingMonthlyLabel">Monthly</span>
+                        <button class="toggle__btn" id="billingToggle" aria-pressed="false"
+                            aria-describedby="billingMonthlyLabel billingYearlyLabel">
+                            <span class="toggle__knob" aria-hidden="true"></span>
+                            <span class="sr-only">Toggle billing cycle</span>
+                        </button>
+                        <span class="toggle__label" id="billingYearlyLabel">Yearly <span class="badge">Save
+                                20%</span></span>
+                    </div>
+                </div>
+
+                <div class="grid pricing">
+                    <article class="price-card reveal">
+                        <h3>Starter</h3>
+                        <p class="price-card__desc">For solo builders</p>
+                        <p class="price">
+                            <span class="price__currency">$</span>
+                            <span class="price__value" data-monthly="9" data-yearly="86">9</span>
+                            <span class="price__cycle">/mo</span>
+                        </p>
+                        <ul class="list">
+                            <li>1 project</li>
+                            <li>Email support</li>
+                            <li>Basic analytics</li>
+                        </ul>
+                        <a class="btn btn--ghost btn--block" href="#contact">Choose Starter</a>
+                    </article>
+
+                    <article class="price-card price-card--featured reveal" aria-label="Most popular plan">
+                        <div class="ribbon">Most popular</div>
+                        <h3>Pro</h3>
+                        <p class="price-card__desc">For serious launches</p>
+                        <p class="price">
+                            <span class="price__currency">$</span>
+                            <span class="price__value" data-monthly="19" data-yearly="182">19</span>
+                            <span class="price__cycle">/mo</span>
+                        </p>
+                        <ul class="list">
+                            <li>Unlimited projects</li>
+                            <li>Priority support</li>
+                            <li>Conversion tips</li>
+                        </ul>
+                        <a class="btn btn--primary btn--block" href="#contact">Choose Pro</a>
+                    </article>
+
+                    <article class="price-card reveal">
+                        <h3>Team</h3>
+                        <p class="price-card__desc">For small squads</p>
+                        <p class="price">
+                            <span class="price__currency">$</span>
+                            <span class="price__value" data-monthly="49" data-yearly="470">49</span>
+                            <span class="price__cycle">/mo</span>
+                        </p>
+                        <ul class="list">
+                            <li>Team access</li>
+                            <li>SLA support</li>
+                            <li>Advanced analytics</li>
+                        </ul>
+                        <a class="btn btn--ghost btn--block" href="#contact">Choose Team</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">FAQ</h2>
+                    <p class="section__subtitle">Questions you’ll get from clients, answered like a grown-up.</p>
+                </div>
+
+                <div class="accordion" id="faqAccordion">
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false">
+                            Is this okay for an entry-level portfolio?
+                            <span class="acc-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="acc-panel" hidden>
+                            <p>Yes. It shows real UI structure, responsiveness, and JS interactions — exactly what
+                                recruiters love.</p>
+                        </div>
+                    </div>
+
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false">
+                            Can I host it on GitHub Pages?
+                            <span class="acc-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="acc-panel" hidden>
+                            <p>Absolutely. It’s static: just HTML/CSS/JS. Push to GitHub, enable Pages, done.</p>
+                        </div>
+                    </div>
+
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false">
+                            How do I customize colors fast?
+                            <span class="acc-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="acc-panel" hidden>
+                            <p>Edit the CSS variables in <code>:root</code>. That’s the “control panel” for theme
+                                colors.</p>
+                        </div>
+                    </div>
+
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false">
+                            Is the JS beginner-friendly?
+                            <span class="acc-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="acc-panel" hidden>
+                            <p>Yep. Small functions, clean selectors, and zero magic. You can explain it in an
+                                interview.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section--alt" id="contact">
+            <div class="container">
+                <div class="contact">
+                    <div class="contact__copy">
+                        <h2 class="section__title">Ready to ship?</h2>
+                        <p class="section__subtitle">
+                            Drop a message. The form has basic validation and a “fake submit” success state (so it works
+                            offline).
+                        </p>
+
+                        <div class="contact__bullets">
+                            <div class="bullet">
+                                <span class="bullet__dot" aria-hidden="true"></span>
+                                <span>Fast, clean, and mobile-ready</span>
+                            </div>
+                            <div class="bullet">
+                                <span class="bullet__dot" aria-hidden="true"></span>
+                                <span>Theme toggle + UI interactions</span>
+                            </div>
+                            <div class="bullet">
+                                <span class="bullet__dot" aria-hidden="true"></span>
+                                <span>Perfect base for client projects</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="form" id="contactForm" novalidate>
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name"
+                                required minlength="2" />
+                            <small class="error" aria-live="polite"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email"
+                                placeholder="you@example.com" required />
+                            <small class="error" aria-live="polite"></small>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell me what you're building..."
+                                required minlength="10"></textarea>
+                            <small class="error" aria-live="polite"></small>
+                        </div>
+
+                        <button class="btn btn--primary btn--block" type="submit">
+                            Send message
+                        </button>
+
+                        <p class="form__note" id="formNote" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p>© <span id="year"></span> NovaLaunch. Built old-school: HTML + CSS + JS.</p>
+            <div class="footer__links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
